@@ -1,0 +1,17 @@
+﻿namespace EduHub.Data.Entities.Identity
+{
+    public class StudentProfile
+    {
+        public int Id { get; set; }
+
+        public string UserId { get; set; } = string.Empty;
+
+        public string? FirstName { get; set; }
+
+        public string? LastName { get; set; }
+
+        public string? ProfilePictureUrl { get; set; }
+
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+    }
+}

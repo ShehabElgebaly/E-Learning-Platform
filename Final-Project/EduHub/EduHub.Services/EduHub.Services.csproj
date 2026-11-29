@@ -10,4 +10,17 @@
     <ProjectReference Include="..\EduHub.Data\EduHub.Data.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Interfaces\Identity\" />
+    <Folder Include="Interfaces\Courses\" />
+    <Folder Include="Interfaces\Learning\" />
+    <Folder Include="Interfaces\Assessment\" />
+    <Folder Include="Interfaces\Commerce\" />
+    <Folder Include="Services\Identity\" />
+    <Folder Include="Services\Courses\" />
+    <Folder Include="Services\Learning\" />
+    <Folder Include="Services\Assessment\" />
+    <Folder Include="Services\Commerce\" />
+  </ItemGroup>
+
 </Project>
